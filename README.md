@@ -46,10 +46,10 @@ El torque de referencia en posición horizontal es:
 *(Reemplaza los valores entre corchetes con los datos exactos registrados en tu prueba)*:
 * **Offset en reposo medido (`OFF` / `RESET_ALL`):** `[0.025] A`
 * **Torque de carga aplicado:** `0.05592 N*m`
-* **Corriente promedio medida en sostén (`I_sosten`):** `[0.215] A`
+* **Corriente promedio medida en sostén (`I_sosten`):** `[0.7751] A`
 * **Constante de torque calculada:**
 
-`Kt = tau_pendulo / I_sosten = 0.05592 N*m / [0.0215] A = [0.012] N*m/A`
+`Kt = tau_pendulo / I_sosten = 0.05592 N*m / [0.0215] A = [0.7214] N*m/A`
 
 *(En el firmware se utiliza un valor inicial por defecto de `0.22 N*m/A`, actualizable en vivo mediante `CAL_KT` o `KT:<valor>`).*
 
